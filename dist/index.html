@@ -1,0 +1,2170 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>سامانه نیازسنجی آموزشی هوشمند | ارائه دمو</title>
+
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="vendor/reveal/dist/reset.css" />
+    <link rel="stylesheet" href="vendor/reveal/dist/reveal.css" />
+    <link rel="stylesheet" href="css/training-needs-theme.css" />
+  </head>
+  <body>
+    <div class="deck-timeline" id="deckTimeline" aria-label="تایم‌لاین اسلایدها">
+      <div class="deck-timeline__label" id="deckTimelineLabel">…</div>
+      <div class="deck-timeline__track" aria-hidden="true">
+        <div class="deck-timeline__line"></div>
+        <div class="deck-timeline__dots"></div>
+      </div>
+      <div class="deck-timeline__hint">کلیک روی نقاط: رفتن به اسلاید</div>
+    </div>
+
+    <div class="embed-modal" id="embedModal" role="dialog" aria-modal="true" aria-label="نمایش وب‌سایت درون ارائه">
+      <div class="embed-modal__panel">
+        <div class="embed-modal__bar">
+          <div class="embed-modal__title">
+            نمایش وب‌سایت:
+            <code id="embedUrlCode">…</code>
+          </div>
+          <div class="embed-modal__actions">
+            <a class="btn btn--primary" id="embedOpenNewTab" href="#" target="_blank" rel="noopener">باز کردن در تب جدید</a>
+            <button class="btn" id="embedClose" type="button">بستن</button>
+          </div>
+        </div>
+        <div class="embed-modal__hint">
+          اگر وب‌سایت داخل این پنجره نمایش داده نشد، احتمالاً به‌دلیل سیاست‌های امنیتی مرورگر/سامانه است؛ از گزینه «تب جدید» استفاده کنید.
+        </div>
+        <iframe id="embedFrame" title="Embedded Website" referrerpolicy="no-referrer"></iframe>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="slides">
+        <!-- Slide 1 -->
+        <section class="tna-slide" data-scheme="demo" data-timeline="عنوان">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M48 150 C70 120, 98 124, 122 98 C144 74, 170 84, 196 58" />
+                <path d="M52 170 H198" opacity="0.35" />
+                <path d="M78 170 V116" opacity="0.35" />
+                <path d="M126 170 V88" opacity="0.35" />
+                <path d="M174 170 V70" opacity="0.35" />
+              </g>
+              <g fill="currentColor">
+                <circle cx="48" cy="150" r="10" />
+                <circle cx="122" cy="98" r="10" />
+                <circle cx="196" cy="58" r="10" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="شبکه هوشمند ابتکار ویستا" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">ارائه‌دهنده: مسعود بخشی (مدیرعامل)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>ارائه برای: شرکت برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">نسخه دمو | نیازسنجی آموزشی نقش‌محور و داده‌محور</span>
+                <h1>سامانه نیازسنجی آموزشی هوشمند</h1>
+                <div class="subtitle">
+                  تبدیل آموزش از «برنامه‌های عمومی و مقطعی» به «مسیرهای آموزشی نقش‌محور، داده‌محور و قابل سنجش»
+                </div>
+                <ul class="bullets">
+                  <li class="fragment">سامانه نیازسنجی آموزشی هوشمند (<span class="ltr">AI Training Needs Assessment</span>)</li>
+                  <li class="fragment">نسخه دمو برای شرکت برق منطقه‌ای استان سمنان</li>
+                  <li class="fragment">مجری: شرکت شبکه هوشمند ابتکار ویستا</li>
+                </ul>
+                <div class="btnrow">
+                  <a class="btn btn--primary" href="https://training.vistapower.ir/" target="_blank" rel="noopener">ورود به دمو سامانه</a>
+                  <a class="btn" data-embed-url="https://training.vistapower.ir/" href="#">باز کردن دمو داخل ارائه</a>
+                </div>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t1g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t1glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.72)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="70" y="80" width="660" height="420" rx="28" fill="url(#t1glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="110" y="130" width="380" height="150" rx="18" fill="rgba(2,132,199,0.06)" stroke="rgba(2,132,199,0.16)" stroke-width="2" />
+                  <rect x="110" y="310" width="380" height="170" rx="18" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+                  <rect x="515" y="130" width="185" height="350" rx="18" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+
+                  <g fill="rgba(11,18,32,0.46)">
+                    <rect x="140" y="158" width="220" height="14" rx="7" />
+                    <rect x="140" y="186" width="180" height="12" rx="6" opacity="0.75" />
+                    <rect x="140" y="214" width="200" height="12" rx="6" opacity="0.75" />
+                  </g>
+
+                  <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="3" stroke-linecap="round">
+                    <path d="M150 366 C210 324, 280 324, 340 360 C388 388, 446 386, 480 356" />
+                  </g>
+                  <g fill="url(#t1g)">
+                    <circle cx="150" cy="366" r="9" />
+                    <circle cx="250" cy="330" r="9" />
+                    <circle cx="340" cy="360" r="9" />
+                    <circle cx="420" cy="382" r="9" />
+                    <circle cx="480" cy="356" r="9" />
+                  </g>
+
+                  <g transform="translate(555 178)">
+                    <path d="M70 18 L140 44 L70 70 L0 44 Z" fill="url(#t1g)" opacity="0.92" />
+                    <path d="M24 52 V86" stroke="rgba(11,18,32,0.22)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M24 86 C44 102, 60 106, 70 106 C88 106, 104 100, 116 88" stroke="rgba(11,18,32,0.22)" stroke-width="6" stroke-linecap="round" fill="none" />
+                    <circle cx="70" cy="150" r="22" fill="rgba(29,78,216,0.08)" stroke="rgba(29,78,216,0.18)" stroke-width="2" />
+                    <path d="M70 138 V162" stroke="url(#t1g)" stroke-width="6" stroke-linecap="round" />
+                    <path d="M58 150 H82" stroke="url(#t1g)" stroke-width="6" stroke-linecap="round" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>دمو سامانه نیازسنجی آموزشی هوشمند</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «امروز دمو سامانه نیازسنجی آموزشی هوشمند را ارائه می‌کنیم؛ یک پلتفرم تحت وب برای پایش نیازهای آموزشی، تحلیل شکاف مهارتی و برنامه‌ریزی دوره‌ها با کمک هوش مصنوعی.
+            هدف، تبدیل آموزش از “برنامه‌های عمومی و مقطعی” به “مسیرهای آموزشی نقش‌محور، داده‌محور و قابل سنجش” است.»
+          </aside>
+        </section>
+
+        <!-- Slide 2 -->
+        <section class="tna-slide" data-scheme="problem" data-timeline="مسئله">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M110 26 L24 184 H196 Z" fill="none" stroke="currentColor" stroke-width="10" stroke-linejoin="round" />
+              <path d="M110 76 V128" stroke="currentColor" stroke-width="12" stroke-linecap="round" />
+              <circle cx="110" cy="152" r="9" fill="currentColor" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">شبکه هوشمند ابتکار ویستا</div>
+                  <div class="brand__meta">مسئله: آموزش بدون همراستایی، هزینه‌زا و کم‌اثر می‌شود</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">چرا به نیازسنجی هوشمند نیاز داریم؟</span>
+                <h2>مسئله‌ای که حل می‌کنیم</h2>
+                <div class="subtitle">تمرکز روی نقش‌های حیاتی، مهارت‌های کلیدی و ریسک‌های واقعی بهره‌برداری</div>
+                <ul class="bullets">
+                  <li class="fragment">آموزش‌ها گاهی غیرهدفمند و کم‌اثر (عدم همراستایی با مأموریت‌های حیاتی)</li>
+                  <li class="fragment">شکاف مهارتی دیر دیده می‌شود (بعد از بروز ریسک عملیاتی)</li>
+                  <li class="fragment">نبود تصویر واحد برای مدیران، منابع انسانی و کارکنان</li>
+                  <li class="fragment">گزارش‌گیری دستی و زمان‌بر</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t2g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t2glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.72)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="90" y="96" width="620" height="408" rx="30" fill="url(#t2glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <g transform="translate(170 160)">
+                    <path d="M230 0 L460 420 H0 Z" fill="rgba(220,38,38,0.08)" stroke="rgba(220,38,38,0.22)" stroke-width="3" />
+                    <path d="M230 130 V252" stroke="url(#t2g)" stroke-width="14" stroke-linecap="round" />
+                    <circle cx="230" cy="308" r="12" fill="url(#t2g)" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.46)">
+                    <rect x="150" y="130" width="250" height="14" rx="7" />
+                    <rect x="150" y="160" width="200" height="12" rx="6" opacity="0.75" />
+                    <rect x="150" y="190" width="230" height="12" rx="6" opacity="0.75" />
+                    <rect x="150" y="220" width="180" height="12" rx="6" opacity="0.75" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>مسئله: هزینه بالا، اثر کم، ریسک عملیاتی</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «در سازمان‌های عملیاتی مثل برق، آموزش اگر دقیق هدف‌گذاری نشود، هم هزینه دارد هم فرصت را می‌سوزاند.
+            مسئله این نیست که “آموزش داشته باشیم”، مسئله این است که آموزش دقیقاً روی نقش‌های حیاتی، مهارت‌های کلیدی و ریسک‌های واقعی متمرکز شود و اثرش قابل اندازه‌گیری باشد.»
+          </aside>
+        </section>
+
+        <!-- Slide 3 -->
+        <section class="tna-slide" data-scheme="demo" data-timeline="دمو">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M52 170 V80" />
+                <path d="M52 170 H196" />
+                <path d="M74 148 L106 124 L140 136 L176 96" />
+              </g>
+              <g fill="currentColor">
+                <circle cx="74" cy="148" r="10" />
+                <circle cx="106" cy="124" r="10" />
+                <circle cx="140" cy="136" r="10" />
+                <circle cx="176" cy="96" r="10" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">سامانه نیازسنجی آموزشی هوشمند</div>
+                  <div class="brand__meta">داشبورد دمو با شاخص‌های نمونه (نمایشی)</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">نمایی از شاخص‌ها در نسخه دمو</span>
+                <h2>دمو چه چیزی را نشان می‌دهد</h2>
+                <div class="subtitle">این اعداد در دمو نمونه هستند و در اجرای واقعی با داده‌های سازمانی جایگزین می‌شوند.</div>
+                <div class="subgrid">
+                  <div class="card fragment">
+                    <div class="card__label">کارکنان پایش‌شده</div>
+                    <div class="card__value">۲٬۴۵۰ <small>(نمایشی)</small></div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">دوره‌های فعال</div>
+                    <div class="card__value">۱۲۸ <small>(نمایشی)</small></div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">گزارش‌های هوش مصنوعی</div>
+                    <div class="card__value">۳۶ <small>(نمایشی)</small></div>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">شاخص همراستایی آموزشی</div>
+                    <div class="card__value">۸۷٪ <small>(نمایشی)</small></div>
+                  </div>
+                </div>
+                <div class="btnrow">
+                  <a class="btn btn--primary" href="https://training.vistapower.ir/" target="_blank" rel="noopener">ورود به دمو</a>
+                  <a class="btn" data-embed-url="https://training.vistapower.ir/" href="#">باز کردن داخل ارائه</a>
+                </div>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t3g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t3glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="70" y="88" width="660" height="424" rx="30" fill="url(#t3glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="110" y="130" width="580" height="120" rx="20" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+                  <rect x="110" y="270" width="360" height="210" rx="20" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+                  <rect x="490" y="270" width="200" height="210" rx="20" fill="rgba(245,158,11,0.05)" stroke="rgba(245,158,11,0.14)" stroke-width="2" />
+
+                  <g fill="rgba(11,18,32,0.44)">
+                    <rect x="140" y="158" width="240" height="14" rx="7" />
+                    <rect x="140" y="188" width="210" height="12" rx="6" opacity="0.78" />
+                  </g>
+
+                  <g fill="none" stroke="rgba(11,18,32,0.20)" stroke-width="3" stroke-linecap="round">
+                    <path d="M150 430 C210 360, 280 380, 340 350 C388 326, 430 332, 450 316" />
+                  </g>
+                  <g fill="url(#t3g)">
+                    <circle cx="150" cy="430" r="9" />
+                    <circle cx="230" cy="380" r="9" />
+                    <circle cx="310" cy="360" r="9" />
+                    <circle cx="380" cy="330" r="9" />
+                    <circle cx="450" cy="316" r="9" />
+                  </g>
+
+                  <g transform="translate(520 300)">
+                    <circle cx="70" cy="70" r="64" fill="rgba(2,132,199,0.06)" stroke="rgba(2,132,199,0.18)" stroke-width="2" />
+                    <path d="M70 32 A38 38 0 1 1 38 92" fill="none" stroke="url(#t3g)" stroke-width="12" stroke-linecap="round" />
+                    <circle cx="70" cy="70" r="6" fill="url(#t3g)" />
+                    <path d="M70 70 L100 54" stroke="rgba(11,18,32,0.32)" stroke-width="6" stroke-linecap="round" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>شاخص‌ها و گزارش‌های نمونه برای نمایش قابلیت‌ها</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «در همین نسخه دمو، ما شاخص‌ها را به شکل داشبورد نشان داده‌ایم: تعداد کارکنان پایش‌شده، دوره‌های فعال، تعداد گزارش‌های AI و شاخص همراستایی آموزشی.
+            این اعداد در دمو نمونه هستند و در اجرای واقعی با داده‌های سازمانی شما جایگزین می‌شوند.»
+          </aside>
+        </section>
+
+        <!-- Slide 4 -->
+        <section class="tna-slide" data-scheme="outputs" data-timeline="خروجی‌ها">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M58 68 H182 V172 H58 Z" opacity="0.35" />
+                <path d="M74 92 H166" />
+                <path d="M74 120 H166" opacity="0.8" />
+                <path d="M74 148 H140" opacity="0.6" />
+              </g>
+              <circle cx="174" cy="148" r="14" fill="currentColor" opacity="0.9" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">سامانه نیازسنجی آموزشی هوشمند</div>
+                  <div class="brand__meta">خروجی‌های کلیدی: از تحلیل شکاف تا برنامه‌ریزی و KPI</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">چه چیزی تحویل می‌گیریم؟</span>
+                <h2>خروجی کلیدی سامانه</h2>
+                <ul class="bullets">
+                  <li class="fragment">تحلیل شکاف مهارتی <span class="ltr">(Skill Gap)</span> در سطح فرد/واحد/سازمان</li>
+                  <li class="fragment">پیشنهاد هوشمند دوره‌ها و مسیر آموزشی</li>
+                  <li class="fragment">برنامه‌ریزی و تقویم آموزشی یکپارچه</li>
+                  <li class="fragment">داشبوردهای نقش‌محور (مدیران/منابع انسانی/کارکنان)</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t4g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t4glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="92" y="98" width="616" height="404" rx="30" fill="url(#t4glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(150 150)">
+                    <rect x="0" y="0" width="210" height="120" rx="20" fill="rgba(15,118,110,0.06)" stroke="rgba(15,118,110,0.18)" stroke-width="2" />
+                    <rect x="290" y="0" width="210" height="120" rx="20" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+                    <rect x="0" y="190" width="210" height="120" rx="20" fill="rgba(245,158,11,0.05)" stroke="rgba(245,158,11,0.14)" stroke-width="2" />
+                    <rect x="290" y="190" width="210" height="120" rx="20" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+
+                    <g fill="none" stroke="rgba(11,18,32,0.20)" stroke-width="4" stroke-linecap="round">
+                      <path d="M210 60 H290" />
+                      <path d="M105 120 V190" />
+                      <path d="M395 120 V190" />
+                    </g>
+                    <g fill="url(#t4g)">
+                      <circle cx="210" cy="60" r="8" />
+                      <circle cx="290" cy="60" r="8" />
+                      <circle cx="105" cy="120" r="8" />
+                      <circle cx="105" cy="190" r="8" />
+                      <circle cx="395" cy="120" r="8" />
+                      <circle cx="395" cy="190" r="8" />
+                    </g>
+
+                    <g fill="rgba(11,18,32,0.46)">
+                      <rect x="24" y="32" width="140" height="12" rx="6" />
+                      <rect x="314" y="32" width="150" height="12" rx="6" />
+                      <rect x="24" y="222" width="156" height="12" rx="6" opacity="0.8" />
+                      <rect x="314" y="222" width="172" height="12" rx="6" opacity="0.8" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>از نیازسنجی تا برنامه‌ریزی و ارزیابی اثربخشی</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «چهار خروجی اصلی داریم: اول شناسایی شکاف مهارتی، دوم پیشنهاد مسیر آموزشی، سوم برنامه‌ریزی تقویمی، و چهارم داشبورد نقش‌محور.
+            خود صفحه دمو هم تاکید کرده که داشبوردها تفکیک‌شده‌اند و پیشنهاد هوشمند ارائه می‌شود.»
+          </aside>
+        </section>
+
+        <!-- Slide 5 -->
+        <section class="tna-slide" data-scheme="value" data-timeline="ارزش">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="120" cy="120" r="78" />
+                <circle cx="120" cy="120" r="44" opacity="0.55" />
+                <path d="M120 42 V70" />
+                <path d="M120 170 V198" />
+                <path d="M42 120 H70" />
+                <path d="M170 120 H198" />
+              </g>
+              <circle cx="120" cy="120" r="12" fill="currentColor" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">سامانه نیازسنجی آموزشی هوشمند</div>
+                  <div class="brand__meta">پیام ارزش برای سازمان‌های عملیاتی مثل برق</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Value Proposition</span>
+                <h2>پیام ارزش برای برق منطقه‌ای</h2>
+                <ul class="bullets">
+                  <li class="fragment">تمرکز آموزش روی «پست‌های حیاتی» و ریسک‌های بهره‌برداری</li>
+                  <li class="fragment">کاهش دوباره‌کاری آموزشی و هزینه‌های کم‌اثر</li>
+                  <li class="fragment">افزایش آمادگی عملیاتی با مسیرهای آموزشی دقیق</li>
+                  <li class="fragment">امکان دفاع مدیریتی با <span class="ltr">KPI</span> و گزارش‌های قابل استناد</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t5g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t5glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="88" y="96" width="624" height="408" rx="30" fill="url(#t5glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(150 150)">
+                    <rect x="0" y="0" width="500" height="120" rx="22" fill="rgba(180,83,9,0.06)" stroke="rgba(180,83,9,0.18)" stroke-width="2" />
+                    <rect x="0" y="150" width="240" height="200" rx="22" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+                    <rect x="260" y="150" width="240" height="200" rx="22" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+
+                    <g fill="rgba(11,18,32,0.46)">
+                      <rect x="24" y="30" width="260" height="14" rx="7" />
+                      <rect x="24" y="60" width="220" height="12" rx="6" opacity="0.75" />
+                      <rect x="24" y="88" width="240" height="12" rx="6" opacity="0.75" />
+                    </g>
+
+                    <g transform="translate(34 178)">
+                      <path d="M50 120 C70 80, 100 70, 130 60 C165 50, 190 30, 210 12" fill="none" stroke="rgba(11,18,32,0.20)" stroke-width="4" stroke-linecap="round" />
+                      <g fill="url(#t5g)">
+                        <circle cx="50" cy="120" r="8" />
+                        <circle cx="130" cy="60" r="8" />
+                        <circle cx="210" cy="12" r="8" />
+                      </g>
+                    </g>
+
+                    <g transform="translate(300 188)">
+                      <circle cx="86" cy="86" r="70" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.18)" stroke-width="2" />
+                      <path d="M86 40 L120 86 L86 132 L52 86 Z" fill="url(#t5g)" opacity="0.92" />
+                      <circle cx="86" cy="86" r="10" fill="rgba(255,255,255,0.92)" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>آموزش قابل دفاع: ریسک کمتر، آمادگی بیشتر</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «برای برق منطقه‌ای، ارزش اصلی این است که آموزش دقیقاً روی پست‌های حساس و مهارت‌های حیاتی قفل می‌شود و می‌توان با عدد نشان داد کجا شکاف داریم،
+            چه دوره‌ای پیشنهاد شده، چه زمانی باید اجرا شود و اثرش چه بوده است.»
+          </aside>
+        </section>
+
+        <!-- Slide 6 -->
+        <section class="tna-slide" data-scheme="people" data-timeline="نقش‌ها">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="120" cy="92" r="34" />
+                <path d="M56 202 C66 162, 92 144, 120 144 C148 144, 174 162, 184 202" />
+                <circle cx="56" cy="110" r="22" opacity="0.55" />
+                <circle cx="184" cy="110" r="22" opacity="0.55" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">سامانه نقش‌محور</div>
+                  <div class="brand__meta">هر نقش، داشبورد و خروجی متناسب با نیاز خودش</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Role-Based Views</span>
+                <h2>کاربران و نقش‌ها</h2>
+                <div class="rolegrid">
+                  <div class="rolecard fragment">
+                    <div class="rolecard__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 19 V10" />
+                        <path d="M10 19 V6" />
+                        <path d="M16 19 V13" />
+                        <path d="M22 19 H2" />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="rolecard__title">مدیر ارشد/مدیریت منابع انسانی</div>
+                      <div class="rolecard__desc">KPI و همراستایی</div>
+                    </div>
+                  </div>
+                  <div class="rolecard fragment">
+                    <div class="rolecard__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 7 H20" />
+                        <path d="M6 11 H18" />
+                        <path d="M8 15 H16" />
+                        <path d="M10 19 H14" />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="rolecard__title">مدیر واحد/سرپرست</div>
+                      <div class="rolecard__desc">نیازهای واحد و اولویت نقش‌ها</div>
+                    </div>
+                  </div>
+                  <div class="rolecard fragment">
+                    <div class="rolecard__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 3 H17 V7 H7 Z" />
+                        <path d="M6 7 V21 H18 V7" />
+                        <path d="M9 11 H15" />
+                        <path d="M9 15 H15" />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="rolecard__title">کارشناس آموزش</div>
+                      <div class="rolecard__desc">طراحی برنامه و ظرفیت‌گذاری</div>
+                    </div>
+                  </div>
+                  <div class="rolecard fragment">
+                    <div class="rolecard__icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 18 C8 12, 12 12, 16 6" />
+                        <path d="M16 6 H20 V10" />
+                        <circle cx="6" cy="18" r="2" />
+                        <circle cx="16" cy="6" r="2" />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="rolecard__title">کارمند</div>
+                      <div class="rolecard__desc">مسیر آموزشی شخصی و تکالیف/گواهی‌ها</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t6g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t6glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="90" y="92" width="620" height="416" rx="30" fill="url(#t6glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(150 160)">
+                    <circle cx="90" cy="110" r="64" fill="rgba(14,165,233,0.06)" stroke="rgba(14,165,233,0.18)" stroke-width="2" />
+                    <circle cx="330" cy="76" r="54" fill="rgba(34,197,94,0.06)" stroke="rgba(34,197,94,0.18)" stroke-width="2" />
+                    <circle cx="360" cy="220" r="60" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+                    <circle cx="170" cy="240" r="52" fill="rgba(245,158,11,0.05)" stroke="rgba(245,158,11,0.14)" stroke-width="2" />
+
+                    <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="4" stroke-linecap="round">
+                      <path d="M140 150 C190 120, 230 112, 285 100" />
+                      <path d="M240 210 C274 186, 300 172, 330 154" />
+                      <path d="M190 250 C230 252, 280 252, 320 244" />
+                    </g>
+
+                    <g fill="url(#t6g)">
+                      <circle cx="90" cy="110" r="8" />
+                      <circle cx="330" cy="76" r="8" />
+                      <circle cx="360" cy="220" r="8" />
+                      <circle cx="170" cy="240" r="8" />
+                    </g>
+
+                    <g fill="rgba(11,18,32,0.56)">
+                      <rect x="58" y="188" width="64" height="10" rx="5" opacity="0.7" />
+                      <rect x="300" y="150" width="72" height="10" rx="5" opacity="0.7" />
+                      <rect x="328" y="300" width="84" height="10" rx="5" opacity="0.65" />
+                      <rect x="138" y="314" width="70" height="10" rx="5" opacity="0.65" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>دیدگاه‌های تفکیک‌شده، داده واحد</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «سامانه نقش‌محور است: مدیر دنبال تصویر کلان است، سرپرست دنبال شکاف‌های واحد خودش، کارشناس آموزش دنبال برنامه‌ریزی و ظرفیت، و کارمند دنبال مسیر شخصی و تکلیف‌های آموزشی.
+            این تفکیک نقش‌ها در معرفی دمو هم ذکر شده است.»
+          </aside>
+        </section>
+
+        <!-- Slide 7 -->
+        <section class="tna-slide" data-scheme="infra" data-timeline="ماژول‌ها">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="50" y="60" width="140" height="120" rx="18" />
+                <path d="M76 92 H164" />
+                <path d="M76 124 H164" opacity="0.8" />
+                <path d="M76 156 H138" opacity="0.6" />
+              </g>
+              <circle cx="168" cy="156" r="10" fill="currentColor" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">پنل یکپارچه (Role-Based)</div>
+                  <div class="brand__meta">چرخه کامل: نیازسنجی → برنامه‌ریزی → اجرا → اثربخشی</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Panel Architecture</span>
+                <h2>معماری منوها و ماژول‌های پنل</h2>
+                <div class="cols2">
+                  <ul class="bullets">
+                    <li class="fragment">داشبورد مدیریتی</li>
+                    <li class="fragment">داشبورد منابع انسانی/آموزش</li>
+                    <li class="fragment">داشبورد کارکنان</li>
+                    <li class="fragment">بانک شایستگی‌ها <span class="ltr">(Competency Dictionary)</span></li>
+                    <li class="fragment">تحلیل شکاف مهارتی <span class="ltr">(Heatmap/Matrix)</span></li>
+                  </ul>
+                  <ul class="bullets">
+                    <li class="fragment">پیشنهاد <span class="ltr">AI</span> و مسیرهای آموزشی</li>
+                    <li class="fragment">تقویم و برنامه آموزشی</li>
+                    <li class="fragment">ارزیابی اثربخشی و بازخورد</li>
+                    <li class="fragment">گزارش‌ها و خروجی‌ها</li>
+                    <li class="fragment">تنظیمات و سطوح دسترسی</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t7g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t7glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="84" y="92" width="632" height="416" rx="30" fill="url(#t7glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="120" y="130" width="210" height="340" rx="20" fill="rgba(51,65,85,0.05)" stroke="rgba(51,65,85,0.16)" stroke-width="2" />
+                  <rect x="350" y="130" width="330" height="150" rx="20" fill="rgba(6,182,212,0.05)" stroke="rgba(6,182,212,0.16)" stroke-width="2" />
+                  <rect x="350" y="300" width="330" height="170" rx="20" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+
+                  <g fill="rgba(11,18,32,0.42)">
+                    <rect x="148" y="156" width="150" height="12" rx="6" />
+                    <rect x="148" y="184" width="132" height="10" rx="5" opacity="0.75" />
+                    <rect x="148" y="210" width="140" height="10" rx="5" opacity="0.75" />
+                    <rect x="148" y="236" width="120" height="10" rx="5" opacity="0.75" />
+                    <rect x="148" y="262" width="142" height="10" rx="5" opacity="0.75" />
+                  </g>
+
+                  <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="3" stroke-linecap="round">
+                    <path d="M382 206 H642" />
+                    <path d="M382 238 H560" opacity="0.75" />
+                    <path d="M382 360 H642" />
+                    <path d="M382 392 H602" opacity="0.75" />
+                    <path d="M382 424 H572" opacity="0.65" />
+                  </g>
+
+                  <g fill="url(#t7g)">
+                    <circle cx="382" cy="206" r="7" />
+                    <circle cx="382" cy="360" r="7" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>چرخه کامل آموزش: داده، تصمیم، اجرا، اثربخشی</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «در نسخه عملیاتی، پنل این ماژول‌ها را دارد: داشبوردهای نقش‌محور، بانک شایستگی‌ها، تحلیل شکاف، پیشنهاد مسیر آموزشی، تقویم، ارزیابی اثربخشی، گزارش‌ها و مدیریت دسترسی.
+            این همان چرخه‌ای است که خود صفحه دمو هم به آن اشاره می‌کند: از نیازسنجی تا ارزیابی اثربخشی و بازخورد.»
+          </aside>
+        </section>
+
+        <!-- Slide 8 -->
+        <section class="tna-slide" data-scheme="dashboard" data-timeline="داشبورد مدیریت">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M60 160 A60 60 0 1 1 180 160" />
+                <path d="M120 160 L160 118" />
+              </g>
+              <circle cx="120" cy="160" r="10" fill="currentColor" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">داشبورد مدیریتی</div>
+                  <div class="brand__meta">تصمیم‌گیری سریع با شاخص‌های روشن و قابل اتکا</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Executive Dashboard</span>
+                <h2>داشبورد مدیریتی چه چیزهایی نمایش می‌دهد</h2>
+                <ul class="bullets">
+                  <li class="fragment">شاخص همراستایی آموزشی با اهداف <span class="ltr">(Alignment Index)</span></li>
+                  <li class="fragment">پوشش آموزشی پست‌های حیاتی <span class="ltr">(Coverage)</span></li>
+                  <li class="fragment">روند تکمیل دوره‌ها <span class="ltr">(Completion Trend)</span></li>
+                  <li class="fragment">ریسک مهارتی واحدها <span class="ltr">(Skill Risk)</span></li>
+                  <li class="fragment">هشدارها و پیشنهادهای <span class="ltr">AI</span></li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t8g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t8glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="78" y="92" width="644" height="416" rx="30" fill="url(#t8glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="120" y="132" width="380" height="150" rx="20" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+                  <rect x="520" y="132" width="160" height="150" rx="20" fill="rgba(132,204,22,0.05)" stroke="rgba(132,204,22,0.16)" stroke-width="2" />
+                  <rect x="120" y="300" width="560" height="188" rx="20" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+
+                  <g transform="translate(552 168)">
+                    <circle cx="48" cy="48" r="46" fill="rgba(132,204,22,0.06)" stroke="rgba(132,204,22,0.18)" stroke-width="2" />
+                    <path d="M48 22 A26 26 0 1 1 28 70" fill="none" stroke="url(#t8g)" stroke-width="10" stroke-linecap="round" />
+                    <circle cx="48" cy="48" r="6" fill="url(#t8g)" />
+                  </g>
+
+                  <g fill="none" stroke="rgba(11,18,32,0.20)" stroke-width="3" stroke-linecap="round">
+                    <path d="M150 430 C220 360, 290 382, 360 340 C420 304, 520 320, 650 290" />
+                  </g>
+                  <g fill="url(#t8g)">
+                    <circle cx="150" cy="430" r="9" />
+                    <circle cx="260" cy="380" r="9" />
+                    <circle cx="360" cy="340" r="9" />
+                    <circle cx="460" cy="316" r="9" />
+                    <circle cx="650" cy="290" r="9" />
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.46)">
+                    <rect x="150" y="158" width="210" height="14" rx="7" />
+                    <rect x="150" y="188" width="178" height="12" rx="6" opacity="0.75" />
+                    <rect x="150" y="216" width="196" height="12" rx="6" opacity="0.75" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>تصمیم مدیریتی در چند ثانیه</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «داشبورد مدیریتی باید در چند ثانیه وضعیت را روشن کند: همراستایی با اهداف، پوشش پست‌های حیاتی، روند تکمیل، ریسک مهارتی و پیشنهادهای AI.
+            در دمو هم نمونه پیشنهاد نمایش داده شده که می‌گوید ظرف ۴۵ روز آینده برای پست‌های حیاتی چند دوره اضافه شود.»
+          </aside>
+        </section>
+
+        <!-- Slide 9 -->
+        <section class="tna-slide" data-scheme="data" data-timeline="داشبورد HR/آموزش">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="56" y="64" width="128" height="128" rx="16" />
+                <path d="M56 110 H184" />
+                <path d="M56 156 H184" opacity="0.8" />
+                <path d="M102 64 V192" opacity="0.8" />
+                <path d="M148 64 V192" opacity="0.8" />
+              </g>
+              <rect x="60" y="68" width="40" height="38" rx="10" fill="currentColor" opacity="0.16" />
+              <rect x="152" y="114" width="28" height="38" rx="10" fill="currentColor" opacity="0.16" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">داشبورد منابع انسانی/آموزش</div>
+                  <div class="brand__meta">مهندسی آموزش: ماتریس، شکاف، بسته پیشنهادی، ظرفیت</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Training Engineering</span>
+                <h2>داشبورد منابع انسانی/آموزش</h2>
+                <ul class="bullets">
+                  <li class="fragment">ماتریس شایستگی نقش‌ها و کارکنان <span class="ltr">(Skill Matrix)</span></li>
+                  <li class="fragment">Heatmap شکاف مهارتی به تفکیک واحد/پست</li>
+                  <li class="fragment">پیشنهاد بسته‌های آموزشی <span class="ltr">(Curriculum)</span></li>
+                  <li class="fragment">ظرفیت‌گذاری: استاد/کلاس/بودجه/زمان</li>
+                  <li class="fragment">صف تأییدات و گردش کار آموزش</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t9g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t9glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="86" y="92" width="628" height="416" rx="30" fill="url(#t9glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="128" y="132" width="250" height="356" rx="20" fill="rgba(8,145,178,0.05)" stroke="rgba(8,145,178,0.18)" stroke-width="2" />
+                  <rect x="398" y="132" width="274" height="210" rx="20" fill="rgba(37,99,235,0.04)" stroke="rgba(37,99,235,0.16)" stroke-width="2" />
+                  <rect x="398" y="360" width="274" height="128" rx="20" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+
+                  <g transform="translate(420 160)">
+                    <g fill="none" stroke="rgba(11,18,32,0.10)" stroke-width="2">
+                      <rect x="0" y="0" width="230" height="160" rx="16" />
+                    </g>
+                    <g>
+                      <rect x="18" y="18" width="34" height="34" rx="10" fill="rgba(220,38,38,0.16)" />
+                      <rect x="58" y="18" width="34" height="34" rx="10" fill="rgba(245,158,11,0.14)" />
+                      <rect x="98" y="18" width="34" height="34" rx="10" fill="rgba(16,185,129,0.12)" />
+                      <rect x="138" y="18" width="34" height="34" rx="10" fill="rgba(29,78,216,0.12)" />
+                      <rect x="178" y="18" width="34" height="34" rx="10" fill="rgba(8,145,178,0.12)" />
+
+                      <rect x="18" y="58" width="34" height="34" rx="10" fill="rgba(245,158,11,0.14)" />
+                      <rect x="58" y="58" width="34" height="34" rx="10" fill="rgba(16,185,129,0.12)" />
+                      <rect x="98" y="58" width="34" height="34" rx="10" fill="rgba(29,78,216,0.12)" />
+                      <rect x="138" y="58" width="34" height="34" rx="10" fill="rgba(220,38,38,0.16)" />
+                      <rect x="178" y="58" width="34" height="34" rx="10" fill="rgba(245,158,11,0.14)" />
+
+                      <rect x="18" y="98" width="34" height="34" rx="10" fill="rgba(16,185,129,0.12)" />
+                      <rect x="58" y="98" width="34" height="34" rx="10" fill="rgba(29,78,216,0.12)" />
+                      <rect x="98" y="98" width="34" height="34" rx="10" fill="rgba(8,145,178,0.12)" />
+                      <rect x="138" y="98" width="34" height="34" rx="10" fill="rgba(245,158,11,0.14)" />
+                      <rect x="178" y="98" width="34" height="34" rx="10" fill="rgba(220,38,38,0.16)" />
+                    </g>
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.44)">
+                    <rect x="156" y="160" width="190" height="14" rx="7" />
+                    <rect x="156" y="190" width="168" height="12" rx="6" opacity="0.75" />
+                    <rect x="156" y="220" width="182" height="12" rx="6" opacity="0.75" />
+                    <rect x="156" y="250" width="150" height="12" rx="6" opacity="0.75" />
+                    <rect x="156" y="280" width="176" height="12" rx="6" opacity="0.75" />
+                  </g>
+
+                  <g fill="url(#t9g)" opacity="0.9">
+                    <circle cx="420" cy="386" r="7" />
+                    <circle cx="450" cy="412" r="7" />
+                    <circle cx="480" cy="386" r="7" />
+                    <circle cx="510" cy="412" r="7" />
+                    <circle cx="540" cy="386" r="7" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>از «لیست دوره‌ها» به «مهندسی آموزش»</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «این داشبورد جایی است که آموزش از حالت “لیست دوره‌ها” به “مهندسی آموزش” تبدیل می‌شود: ماتریس مهارت، شکاف‌ها، بسته‌های پیشنهادی، ظرفیت‌گذاری و گردش کار تأیید.
+            یعنی برنامه آموزشی قابل اجرا و قابل دفاع تولید می‌کنیم.»
+          </aside>
+        </section>
+
+        <!-- Slide 10 -->
+        <section class="tna-slide" data-scheme="people" data-timeline="داشبورد کارکنان">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M56 174 C92 132, 120 132, 156 90" />
+                <path d="M156 90 H194 V128" />
+                <circle cx="56" cy="174" r="12" />
+                <circle cx="156" cy="90" r="12" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">تجربه کاربری کارکنان</div>
+                  <div class="brand__meta">مسیر آموزشی شخصی، پیشنهادها و یادآورها</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Employee Dashboard</span>
+                <h2>داشبورد کارکنان</h2>
+                <ul class="bullets">
+                  <li class="fragment">مسیر آموزشی شخصی <span class="ltr">(Learning Path)</span></li>
+                  <li class="fragment">دوره‌های پیشنهادی و اولویت‌بندی</li>
+                  <li class="fragment">وضعیت تکمیل، آزمون، گواهی</li>
+                  <li class="fragment">اعلان‌ها و یادآورها <span class="ltr">(Reminder)</span></li>
+                  <li class="fragment">درخواست/ثبت بازخورد</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t10g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t10glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="86" y="92" width="628" height="416" rx="30" fill="url(#t10glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="126" y="132" width="220" height="356" rx="20" fill="rgba(14,165,233,0.05)" stroke="rgba(14,165,233,0.16)" stroke-width="2" />
+                  <rect x="368" y="132" width="306" height="356" rx="20" fill="rgba(34,197,94,0.05)" stroke="rgba(34,197,94,0.16)" stroke-width="2" />
+
+                  <g transform="translate(400 170)">
+                    <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="6" stroke-linecap="round">
+                      <path d="M40 40 H240" />
+                      <path d="M40 120 H240" opacity="0.8" />
+                      <path d="M40 200 H240" opacity="0.65" />
+                    </g>
+                    <g fill="url(#t10g)">
+                      <circle cx="40" cy="40" r="12" />
+                      <circle cx="140" cy="40" r="12" opacity="0.9" />
+                      <circle cx="240" cy="40" r="12" opacity="0.8" />
+
+                      <circle cx="40" cy="120" r="12" opacity="0.9" />
+                      <circle cx="140" cy="120" r="12" opacity="0.8" />
+                      <circle cx="240" cy="120" r="12" opacity="0.7" />
+
+                      <circle cx="40" cy="200" r="12" opacity="0.8" />
+                      <circle cx="140" cy="200" r="12" opacity="0.7" />
+                      <circle cx="240" cy="200" r="12" opacity="0.65" />
+                    </g>
+                    <g fill="rgba(11,18,32,0.46)">
+                      <rect x="56" y="26" width="90" height="10" rx="5" opacity="0.75" />
+                      <rect x="56" y="106" width="120" height="10" rx="5" opacity="0.7" />
+                      <rect x="56" y="186" width="150" height="10" rx="5" opacity="0.65" />
+                    </g>
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.44)">
+                    <rect x="154" y="158" width="160" height="14" rx="7" />
+                    <rect x="154" y="188" width="132" height="12" rx="6" opacity="0.75" />
+                    <rect x="154" y="218" width="148" height="12" rx="6" opacity="0.75" />
+                    <rect x="154" y="248" width="120" height="12" rx="6" opacity="0.75" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>تجربه کاربری خوب = داده بهتر + تکمیل بالاتر</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «برای کارمند، سامانه باید ساده و روشن باشد: مسیر آموزشی، پیشنهادهای اولویت‌دار، وضعیت تکمیل و گواهی، یادآورها و ثبت بازخورد.
+            اگر تجربه کاربری خوب نباشد، نرخ تکمیل و کیفیت داده افت می‌کند و کل تحلیل بی‌ارزش می‌شود.»
+          </aside>
+        </section>
+
+        <!-- Slide 11 -->
+        <section class="tna-slide" data-scheme="outputs" data-timeline="تقویم شمسی">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="54" y="66" width="132" height="120" rx="18" />
+                <path d="M54 102 H186" />
+                <path d="M84 54 V78" />
+                <path d="M156 54 V78" />
+                <path d="M90 124 H110" />
+                <path d="M130 124 H150" opacity="0.8" />
+                <path d="M90 152 H110" opacity="0.8" />
+                <path d="M130 152 H150" opacity="0.6" />
+              </g>
+              <circle cx="168" cy="168" r="10" fill="currentColor" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">برنامه‌ریزی و تقویم آموزشی</div>
+                  <div class="brand__meta">تقویم رسمی ایران + محدودیت‌های عملیاتی</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Jalali Calendar</span>
+                <h2>تقویم شمسی و برنامه‌ریزی</h2>
+                <ul class="bullets">
+                  <li class="fragment">تقویم شمسی یکپارچه (زمان‌بندی رسمی ایران)</li>
+                  <li class="fragment">برنامه آموزشی ماهانه/فصلی/سالانه</li>
+                  <li class="fragment">همپوشانی با شیفت‌ها و محدودیت‌های عملیاتی</li>
+                  <li class="fragment">مدیریت ظرفیت و تداخل‌ها</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t11g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t11glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="90" y="92" width="620" height="416" rx="30" fill="url(#t11glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="130" y="132" width="540" height="60" rx="18" fill="rgba(15,118,110,0.05)" stroke="rgba(15,118,110,0.18)" stroke-width="2" />
+                  <rect x="130" y="210" width="540" height="278" rx="22" fill="rgba(29,78,216,0.04)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+
+                  <g transform="translate(156 236)">
+                    <g fill="none" stroke="rgba(11,18,32,0.10)" stroke-width="2">
+                      <rect x="0" y="0" width="490" height="228" rx="18" />
+                    </g>
+                    <g fill="rgba(11,18,32,0.40)">
+                      <rect x="22" y="20" width="64" height="12" rx="6" />
+                      <rect x="108" y="20" width="64" height="12" rx="6" opacity="0.7" />
+                      <rect x="194" y="20" width="64" height="12" rx="6" opacity="0.7" />
+                      <rect x="280" y="20" width="64" height="12" rx="6" opacity="0.7" />
+                      <rect x="366" y="20" width="64" height="12" rx="6" opacity="0.7" />
+                    </g>
+                    <g>
+                      <rect x="22" y="58" width="64" height="44" rx="14" fill="rgba(16,185,129,0.12)" />
+                      <rect x="108" y="58" width="64" height="44" rx="14" fill="rgba(245,158,11,0.14)" />
+                      <rect x="194" y="58" width="64" height="44" rx="14" fill="rgba(29,78,216,0.12)" />
+                      <rect x="280" y="58" width="64" height="44" rx="14" fill="rgba(11,18,32,0.06)" />
+                      <rect x="366" y="58" width="64" height="44" rx="14" fill="rgba(220,38,38,0.14)" />
+                    </g>
+                    <g fill="url(#t11g)" opacity="0.92">
+                      <circle cx="54" cy="80" r="6" />
+                      <circle cx="140" cy="80" r="6" />
+                      <circle cx="226" cy="80" r="6" />
+                      <circle cx="412" cy="80" r="6" />
+                    </g>
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.44)">
+                    <rect x="160" y="154" width="220" height="14" rx="7" />
+                    <rect x="160" y="178" width="160" height="12" rx="6" opacity="0.75" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>زمان‌بندی واقع‌بینانه با محدودیت شیفت و ظرفیت</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «نکته مهم در سازمان‌های ایرانی، تقویم شمسی و هماهنگی با محدودیت‌های عملیاتی است.
+            دمو صراحتاً می‌گوید زمان‌بندی‌ها بر اساس تقویم رسمی ایران است و این برای برنامه‌ریزی واقعی حیاتی است.»
+          </aside>
+        </section>
+
+        <!-- Slide 12 -->
+        <section class="tna-slide" data-scheme="demo" data-timeline="هوش مصنوعی">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M84 58 C92 44, 108 36, 120 36 C144 36, 162 54, 162 78 C162 90, 156 100, 148 108" />
+                <path d="M96 182 H144" />
+                <path d="M96 204 H144" opacity="0.7" />
+                <path d="M92 116 C84 108, 78 98, 78 86 C78 74, 84 64, 92 58" />
+                <path d="M148 108 C140 116, 132 120, 120 120 C108 120, 100 116, 92 116" />
+              </g>
+              <circle cx="120" cy="78" r="12" fill="currentColor" opacity="0.85" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">موتور هوش مصنوعی</div>
+                  <div class="brand__meta">خروجی‌های عملیاتی، نه تزئینی</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">AI Outputs</span>
+                <h2>موتور هوش مصنوعی دقیقاً چه خروجی‌هایی می‌دهد</h2>
+                <ul class="bullets">
+                  <li class="fragment">شناسایی شکاف مهارتی <span class="ltr">(Gap Detection)</span></li>
+                  <li class="fragment">خوشه‌بندی کارکنان با الگوی نیاز مشابه <span class="ltr">(Clustering)</span></li>
+                  <li class="fragment">پیش‌بینی نیازهای آینده <span class="ltr">(Forecasting)</span></li>
+                  <li class="fragment">پیشنهاد دوره <span class="ltr">(Recommendation)</span></li>
+                  <li class="fragment">اولویت‌بندی بر اساس ریسک پست‌های حیاتی</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t12g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t12glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="80" y="92" width="640" height="416" rx="30" fill="url(#t12glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(150 160)">
+                    <rect x="0" y="0" width="200" height="84" rx="18" fill="rgba(2,132,199,0.05)" stroke="rgba(2,132,199,0.18)" stroke-width="2" />
+                    <rect x="0" y="110" width="200" height="84" rx="18" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.18)" stroke-width="2" />
+                    <rect x="0" y="220" width="200" height="84" rx="18" fill="rgba(245,158,11,0.05)" stroke="rgba(245,158,11,0.16)" stroke-width="2" />
+
+                    <rect x="330" y="70" width="240" height="240" rx="26" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+
+                    <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="5" stroke-linecap="round">
+                      <path d="M200 42 H330" />
+                      <path d="M200 152 H330" opacity="0.8" />
+                      <path d="M200 262 H330" opacity="0.7" />
+                    </g>
+                    <g fill="url(#t12g)">
+                      <circle cx="200" cy="42" r="9" />
+                      <circle cx="330" cy="42" r="9" />
+                      <circle cx="200" cy="152" r="9" opacity="0.9" />
+                      <circle cx="330" cy="152" r="9" opacity="0.9" />
+                      <circle cx="200" cy="262" r="9" opacity="0.85" />
+                      <circle cx="330" cy="262" r="9" opacity="0.85" />
+                    </g>
+
+                    <g transform="translate(360 100)">
+                      <circle cx="90" cy="90" r="78" fill="rgba(29,78,216,0.06)" stroke="rgba(29,78,216,0.18)" stroke-width="2" />
+                      <g fill="url(#t12g)" opacity="0.9">
+                        <circle cx="90" cy="44" r="10" />
+                        <circle cx="46" cy="90" r="10" />
+                        <circle cx="134" cy="90" r="10" />
+                        <circle cx="90" cy="136" r="10" />
+                      </g>
+                      <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="4" stroke-linecap="round">
+                        <path d="M90 44 V136" />
+                        <path d="M46 90 H134" />
+                      </g>
+                      <circle cx="90" cy="90" r="10" fill="rgba(255,255,255,0.92)" stroke="rgba(11,18,32,0.18)" stroke-width="2" />
+                    </g>
+                  </g>
+
+                  <g fill="rgba(11,18,32,0.44)">
+                    <rect x="178" y="186" width="120" height="12" rx="6" />
+                    <rect x="178" y="296" width="140" height="12" rx="6" opacity="0.75" />
+                    <rect x="178" y="406" width="150" height="12" rx="6" opacity="0.7" />
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>AI برای تصمیم‌یار: شکاف، پیش‌بینی، پیشنهاد، اولویت</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «هوش مصنوعی اینجا فقط برای تزئین نیست. کارهای مشخص می‌کند: شکاف مهارتی را تشخیص می‌دهد، گروه‌های دارای نیاز مشابه را پیدا می‌کند، نیاز آینده را پیش‌بینی می‌کند،
+            دوره پیشنهاد می‌دهد و برای پست‌های حیاتی اولویت را بر اساس ریسک بالا می‌برد. در معرفی دمو هم همین کارکردها ذکر شده است.»
+          </aside>
+        </section>
+
+        <!-- Slide 13 -->
+        <section class="tna-slide" data-scheme="infra" data-timeline="الگوریتم‌ها">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="120" cy="120" r="58" />
+                <path d="M120 62 V48" />
+                <path d="M120 192 V206" />
+                <path d="M62 120 H48" />
+                <path d="M192 120 H206" />
+                <path d="M84 84 L74 74" />
+                <path d="M156 156 L166 166" />
+                <path d="M156 84 L166 74" />
+                <path d="M84 156 L74 166" />
+              </g>
+              <circle cx="120" cy="120" r="16" fill="currentColor" opacity="0.85" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">الگوریتم‌ها و روش‌ها</div>
+                  <div class="brand__meta">پیشنهاد، امتیازدهی، بهینه‌سازی، توضیح‌پذیری</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Production Methods</span>
+                <h2>الگوریتم‌ها و روش‌های پیشنهادی (اجرای واقعی)</h2>
+                <ul class="bullets">
+                  <li class="fragment">Gap Scoring: مقایسه مهارت موردنیاز نقش با وضعیت فرد</li>
+                  <li class="fragment">Recommender: محتوای مشابه + رفتار مشابه + قوانین سازمانی</li>
+                  <li class="fragment">Optimization: زمان‌بندی دوره‌ها با محدودیت ظرفیت و شیفت <span class="ltr">(MILP/Heuristic)</span></li>
+                  <li class="fragment">Explainability: «چرا این دوره پیشنهاد شد؟»</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t13g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t13glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="86" y="92" width="628" height="416" rx="30" fill="url(#t13glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(140 170)">
+                    <rect x="0" y="0" width="180" height="220" rx="22" fill="rgba(51,65,85,0.05)" stroke="rgba(51,65,85,0.18)" stroke-width="2" />
+                    <rect x="214" y="0" width="180" height="220" rx="22" fill="rgba(6,182,212,0.05)" stroke="rgba(6,182,212,0.16)" stroke-width="2" />
+                    <rect x="428" y="0" width="180" height="220" rx="22" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+
+                    <g fill="rgba(11,18,32,0.46)">
+                      <rect x="22" y="26" width="120" height="12" rx="6" />
+                      <rect x="236" y="26" width="120" height="12" rx="6" />
+                      <rect x="450" y="26" width="120" height="12" rx="6" />
+                      <rect x="22" y="52" width="90" height="10" rx="5" opacity="0.7" />
+                      <rect x="236" y="52" width="98" height="10" rx="5" opacity="0.7" />
+                      <rect x="450" y="52" width="108" height="10" rx="5" opacity="0.7" />
+                    </g>
+
+                    <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="4" stroke-linecap="round">
+                      <path d="M90 110 C112 96, 134 96, 156 110" />
+                      <path d="M304 110 C326 96, 348 96, 370 110" />
+                      <path d="M518 110 C540 96, 562 96, 584 110" />
+                    </g>
+                    <g fill="url(#t13g)">
+                      <circle cx="90" cy="110" r="8" />
+                      <circle cx="156" cy="110" r="8" />
+                      <circle cx="304" cy="110" r="8" opacity="0.9" />
+                      <circle cx="370" cy="110" r="8" opacity="0.9" />
+                      <circle cx="518" cy="110" r="8" opacity="0.85" />
+                      <circle cx="584" cy="110" r="8" opacity="0.85" />
+                    </g>
+
+                    <g transform="translate(214 154)">
+                      <rect x="0" y="0" width="394" height="66" rx="18" fill="rgba(11,18,32,0.04)" stroke="rgba(11,18,32,0.10)" stroke-width="2" />
+                      <path d="M24 34 H292" stroke="rgba(11,18,32,0.22)" stroke-width="6" stroke-linecap="round" />
+                      <circle cx="336" cy="34" r="16" fill="url(#t13g)" opacity="0.92" />
+                      <path d="M332 34 H340" stroke="rgba(255,255,255,0.92)" stroke-width="4" stroke-linecap="round" />
+                      <path d="M336 30 V38" stroke="rgba(255,255,255,0.92)" stroke-width="4" stroke-linecap="round" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>توضیح‌پذیری: چرا؟ بر اساس کدام شکاف؟ برای کدام نقش؟</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «در اجرا، سه موتور داریم: امتیاز شکاف مهارتی، موتور پیشنهاد دوره، و موتور بهینه‌سازی برنامه آموزشی.
+            یک اصل حیاتی هم توضیح‌پذیری است: سیستم باید بگوید چرا این دوره پیشنهاد شده، بر اساس کدام شکاف و کدام نقش و کدام هدف سازمانی.»
+          </aside>
+        </section>
+
+        <!-- Slide 14 -->
+        <section class="tna-slide" data-scheme="data" data-timeline="داده‌های لازم">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="120" cy="70" rx="66" ry="22" />
+                <path d="M54 70 V150" />
+                <path d="M186 70 V150" />
+                <ellipse cx="120" cy="150" rx="66" ry="22" />
+                <path d="M70 184 H170" />
+              </g>
+              <circle cx="120" cy="184" r="10" fill="currentColor" opacity="0.85" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">داده، پایه کیفیت خروجی</div>
+                  <div class="brand__meta">حداقل داده‌های موردنیاز برای اجرای واقعی</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Data Requirements</span>
+                <h2>داده‌های لازم برای اجرای واقعی</h2>
+                <ul class="bullets">
+                  <li class="fragment"><span class="ltr">HR Master Data</span>: پرسنل، واحد، پست سازمانی، چارت</li>
+                  <li class="fragment"><span class="ltr">Job/Role Profiles</span>: شرح شغل، مهارت‌های موردنیاز، سطح مهارت</li>
+                  <li class="fragment"><span class="ltr">Training History</span>: سوابق دوره، آزمون، گواهی، تاریخ انقضا</li>
+                  <li class="fragment"><span class="ltr">Performance/Assessment</span>: ارزیابی عملکرد، آزمون‌های مهارتی</li>
+                  <li class="fragment"><span class="ltr">Operational Constraints</span>: شیفت‌ها، محدودیت حضور، ظرفیت آموزش</li>
+                  <li class="fragment"><span class="ltr">Course Catalog</span>: سرفصل، پیش‌نیاز، هزینه، مدت، روش ارائه</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t14g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t14glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="88" y="92" width="624" height="416" rx="30" fill="url(#t14glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(150 160)">
+                    <rect x="0" y="0" width="220" height="308" rx="22" fill="rgba(8,145,178,0.05)" stroke="rgba(8,145,178,0.18)" stroke-width="2" />
+                    <rect x="250" y="0" width="360" height="140" rx="22" fill="rgba(37,99,235,0.04)" stroke="rgba(37,99,235,0.16)" stroke-width="2" />
+                    <rect x="250" y="168" width="360" height="140" rx="22" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+
+                    <g fill="rgba(11,18,32,0.44)">
+                      <rect x="26" y="28" width="160" height="12" rx="6" />
+                      <rect x="26" y="54" width="140" height="10" rx="5" opacity="0.75" />
+                      <rect x="26" y="78" width="152" height="10" rx="5" opacity="0.75" />
+                      <rect x="26" y="102" width="132" height="10" rx="5" opacity="0.75" />
+                      <rect x="26" y="126" width="148" height="10" rx="5" opacity="0.75" />
+                    </g>
+
+                    <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="4" stroke-linecap="round">
+                      <path d="M220 72 H250" />
+                      <path d="M220 240 H250" opacity="0.8" />
+                    </g>
+                    <g fill="url(#t14g)">
+                      <circle cx="220" cy="72" r="8" />
+                      <circle cx="250" cy="72" r="8" />
+                      <circle cx="220" cy="240" r="8" opacity="0.9" />
+                      <circle cx="250" cy="240" r="8" opacity="0.9" />
+                    </g>
+
+                    <g fill="rgba(11,18,32,0.44)">
+                      <rect x="276" y="28" width="180" height="12" rx="6" />
+                      <rect x="276" y="54" width="240" height="10" rx="5" opacity="0.75" />
+                      <rect x="276" y="84" width="210" height="10" rx="5" opacity="0.75" />
+                      <rect x="276" y="196" width="200" height="12" rx="6" />
+                      <rect x="276" y="222" width="230" height="10" rx="5" opacity="0.75" />
+                      <rect x="276" y="252" width="180" height="10" rx="5" opacity="0.75" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>کیفیت داده = کیفیت تصمیم و پیشنهاد</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «کیفیت خروجی، مستقیم به کیفیت داده بستگی دارد. ما حداقل به داده منابع انسانی، پروفایل نقش‌ها و مهارت‌های لازم، سوابق آموزش، ارزیابی‌های مهارتی/عملکردی،
+            محدودیت‌های عملیاتی مثل شیفت، و کاتالوگ دوره‌ها نیاز داریم.»
+          </aside>
+        </section>
+
+        <!-- Slide 15 -->
+        <section class="tna-slide" data-scheme="outputs" data-timeline="دیکشنری شایستگی">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M66 54 H168 V186 H66 Z" />
+                <path d="M90 80 H148" />
+                <path d="M90 108 H148" opacity="0.8" />
+                <path d="M90 136 H132" opacity="0.65" />
+              </g>
+              <path d="M66 54 C86 68, 98 66, 110 54" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" opacity="0.5" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">ستون فقرات سامانه</div>
+                  <div class="brand__meta">فرهنگ مهارت‌ها + سطح‌بندی + نگاشت نقش↔مهارت↔دوره</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Competency Framework</span>
+                <h2>استاندارد داده و دیکشنری شایستگی</h2>
+                <ul class="bullets">
+                  <li class="fragment">تعریف فرهنگ مهارت‌ها <span class="ltr">(Competency Framework)</span></li>
+                  <li class="fragment">سطوح مهارت <span class="ltr">(L1..L5)</span> و معیار سنجش</li>
+                  <li class="fragment">نگاشت نقش ↔ مهارت ↔ دوره</li>
+                  <li class="fragment">کنترل کیفیت داده <span class="ltr">(Data QA)</span></li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t15g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t15glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="86" y="92" width="628" height="416" rx="30" fill="url(#t15glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(150 150)">
+                    <rect x="0" y="0" width="240" height="340" rx="24" fill="rgba(15,118,110,0.05)" stroke="rgba(15,118,110,0.18)" stroke-width="2" />
+                    <rect x="280" y="0" width="320" height="140" rx="24" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+                    <rect x="280" y="176" width="320" height="164" rx="24" fill="rgba(245,158,11,0.05)" stroke="rgba(245,158,11,0.16)" stroke-width="2" />
+
+                    <g transform="translate(26 32)">
+                      <g fill="none" stroke="rgba(11,18,32,0.14)" stroke-width="2">
+                        <rect x="0" y="0" width="188" height="280" rx="18" />
+                      </g>
+                      <g>
+                        <rect x="18" y="18" width="152" height="40" rx="14" fill="rgba(29,78,216,0.10)" />
+                        <rect x="18" y="72" width="152" height="40" rx="14" fill="rgba(16,185,129,0.10)" />
+                        <rect x="18" y="126" width="152" height="40" rx="14" fill="rgba(245,158,11,0.12)" />
+                        <rect x="18" y="180" width="152" height="40" rx="14" fill="rgba(11,18,32,0.06)" />
+                        <rect x="18" y="234" width="152" height="40" rx="14" fill="rgba(220,38,38,0.12)" />
+                      </g>
+                      <g fill="rgba(11,18,32,0.46)">
+                        <rect x="38" y="32" width="66" height="12" rx="6" />
+                        <rect x="38" y="86" width="66" height="12" rx="6" opacity="0.85" />
+                        <rect x="38" y="140" width="66" height="12" rx="6" opacity="0.8" />
+                        <rect x="38" y="194" width="66" height="12" rx="6" opacity="0.75" />
+                        <rect x="38" y="248" width="66" height="12" rx="6" opacity="0.7" />
+                      </g>
+                    </g>
+
+                    <g transform="translate(316 44)">
+                      <g fill="rgba(11,18,32,0.44)">
+                        <rect x="0" y="0" width="220" height="12" rx="6" />
+                        <rect x="0" y="26" width="190" height="10" rx="5" opacity="0.75" />
+                        <rect x="0" y="52" width="210" height="10" rx="5" opacity="0.75" />
+                      </g>
+                      <g fill="url(#t15g)" opacity="0.9">
+                        <circle cx="12" cy="96" r="8" />
+                        <circle cx="62" cy="96" r="8" />
+                        <circle cx="112" cy="96" r="8" />
+                        <circle cx="162" cy="96" r="8" />
+                      </g>
+                      <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="4" stroke-linecap="round">
+                        <path d="M12 96 H162" />
+                      </g>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>اگر دیکشنری استاندارد نباشد، تحلیل هم استاندارد نیست</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «اگر فرهنگ مهارت‌ها استاندارد نباشد، سامانه به جای تحلیل، آشفته‌سازی می‌کند. باید یک دیکشنری شایستگی داشته باشیم، سطح مهارت تعریف شود،
+            و نگاشت نقش به مهارت و مهارت به دوره مشخص شود. این بخش، ستون فقرات سامانه است.»
+          </aside>
+        </section>
+
+        <!-- Slide 16 -->
+        <section class="tna-slide" data-scheme="demo" data-timeline="گزارش‌ها">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M70 54 H150 L182 86 V186 H70 Z" />
+                <path d="M150 54 V86 H182" />
+                <path d="M92 118 H160" />
+                <path d="M92 146 H160" opacity="0.8" />
+                <path d="M92 174 H138" opacity="0.6" />
+              </g>
+              <circle cx="164" cy="174" r="12" fill="currentColor" opacity="0.2" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">گزارش‌های مدیریتی</div>
+                  <div class="brand__meta">قابل استناد، قابل خروجی، قابل ارائه</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Management Outputs</span>
+                <h2>گزارش‌ها و خروجی‌های قابل ارائه به مدیریت</h2>
+                <ul class="bullets">
+                  <li class="fragment">گزارش شکاف مهارتی سازمان و واحدها</li>
+                  <li class="fragment">گزارش پوشش پست‌های حیاتی (قبل/بعد)</li>
+                  <li class="fragment">گزارش اثربخشی دوره‌ها (KPI محور)</li>
+                  <li class="fragment">گزارش همراستایی با اهداف استراتژیک</li>
+                  <li class="fragment">خروجی <span class="ltr">PDF/Excel</span> و داشبورد تعاملی</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t16g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t16glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="84" y="92" width="632" height="416" rx="30" fill="url(#t16glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+                  <rect x="124" y="132" width="290" height="356" rx="22" fill="rgba(2,132,199,0.05)" stroke="rgba(2,132,199,0.18)" stroke-width="2" />
+                  <rect x="434" y="132" width="242" height="170" rx="22" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+                  <rect x="434" y="318" width="242" height="170" rx="22" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+
+                  <g fill="rgba(11,18,32,0.44)">
+                    <rect x="156" y="160" width="220" height="14" rx="7" />
+                    <rect x="156" y="190" width="190" height="12" rx="6" opacity="0.75" />
+                    <rect x="156" y="220" width="210" height="12" rx="6" opacity="0.75" />
+                    <rect x="156" y="250" width="160" height="12" rx="6" opacity="0.75" />
+                  </g>
+
+                  <g transform="translate(464 168)">
+                    <rect x="0" y="0" width="180" height="46" rx="16" fill="rgba(220,38,38,0.10)" stroke="rgba(220,38,38,0.20)" stroke-width="2" />
+                    <rect x="0" y="60" width="180" height="46" rx="16" fill="rgba(16,185,129,0.10)" stroke="rgba(16,185,129,0.20)" stroke-width="2" />
+                    <rect x="0" y="120" width="180" height="46" rx="16" fill="rgba(29,78,216,0.10)" stroke="rgba(29,78,216,0.20)" stroke-width="2" />
+                    <g fill="url(#t16g)" opacity="0.92">
+                      <circle cx="18" cy="24" r="7" />
+                      <circle cx="18" cy="84" r="7" />
+                      <circle cx="18" cy="144" r="7" />
+                    </g>
+                    <g fill="rgba(11,18,32,0.42)">
+                      <rect x="36" y="18" width="90" height="12" rx="6" />
+                      <rect x="36" y="78" width="110" height="12" rx="6" />
+                      <rect x="36" y="138" width="120" height="12" rx="6" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>گزارش مدیرپسند: شکاف، پوشش، اثربخشی، همراستایی</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «خروجی‌ها باید مدیرپسند و قابل استناد باشند: شکاف مهارتی، پوشش پست‌های حیاتی، اثربخشی دوره‌ها، همراستایی با اهداف و خروجی‌های استاندارد.
+            در دمو هم روی داشبورد مدیریتی و گزارش‌های دقیق تاکید شده است.»
+          </aside>
+        </section>
+
+        <!-- Slide 17 -->
+        <section class="tna-slide" data-scheme="security" data-timeline="امنیت">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M120 38 L186 70 V120 C186 162, 156 192, 120 204 C84 192, 54 162, 54 120 V70 Z" fill="none" stroke="currentColor" stroke-width="10" stroke-linejoin="round" />
+              <path d="M92 118 V104 C92 88, 104 78, 120 78 C136 78, 148 88, 148 104 V118" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" />
+              <rect x="90" y="118" width="60" height="48" rx="14" fill="currentColor" opacity="0.18" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">امنیت و محرمانگی</div>
+                  <div class="brand__meta">داده منابع انسانی و مهارتی، نیازمند کنترل دسترسی و ممیزی</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Security &amp; Privacy</span>
+                <h2>امنیت، محرمانگی و سطوح دسترسی</h2>
+                <ul class="bullets">
+                  <li class="fragment"><span class="ltr">RBAC</span> نقش‌محور (مدیر/آموزش/سرپرست/کارمند)</li>
+                  <li class="fragment"><span class="ltr">Audit Log</span> (ثبت تغییرات و مشاهده‌ها)</li>
+                  <li class="fragment">رمزنگاری ارتباط <span class="ltr">(TLS)</span> و سیاست نگهداری داده</li>
+                  <li class="fragment">حداقل‌سازی داده حساس <span class="ltr">(Privacy by Design)</span></li>
+                  <li class="fragment">(در صورت وجود) اتصال به <span class="ltr">SSO/AD/LDAP</span></li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t17g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t17glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="84" y="92" width="632" height="416" rx="30" fill="url(#t17glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(210 150)">
+                    <path d="M190 0 L330 54 V154 C330 240, 270 298, 190 322 C110 298, 50 240, 50 154 V54 Z" fill="rgba(220,38,38,0.07)" stroke="rgba(220,38,38,0.22)" stroke-width="2" />
+                    <path d="M150 156 V130 C150 102, 170 86, 190 86 C210 86, 230 102, 230 130 V156" fill="none" stroke="rgba(11,18,32,0.22)" stroke-width="10" stroke-linecap="round" />
+                    <rect x="138" y="156" width="104" height="92" rx="26" fill="rgba(255,255,255,0.70)" stroke="rgba(11,18,32,0.14)" stroke-width="2" />
+                    <circle cx="190" cy="200" r="10" fill="url(#t17g)" />
+                    <path d="M190 200 V226" stroke="url(#t17g)" stroke-width="8" stroke-linecap="round" />
+                  </g>
+
+                  <g transform="translate(118 386)">
+                    <rect x="0" y="0" width="564" height="88" rx="22" fill="rgba(11,18,32,0.04)" stroke="rgba(11,18,32,0.10)" stroke-width="2" />
+                    <g fill="url(#t17g)" opacity="0.9">
+                      <circle cx="34" cy="44" r="9" />
+                      <circle cx="96" cy="44" r="9" opacity="0.9" />
+                      <circle cx="158" cy="44" r="9" opacity="0.85" />
+                      <circle cx="220" cy="44" r="9" opacity="0.8" />
+                    </g>
+                    <g fill="rgba(11,18,32,0.44)">
+                      <rect x="256" y="38" width="210" height="12" rx="6" />
+                      <rect x="482" y="38" width="52" height="12" rx="6" opacity="0.75" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>کنترل دسترسی + ممیزی + حریم خصوصی</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «این سامانه با داده منابع انسانی و مهارتی کار می‌کند، پس کنترل دسترسی و ممیزی ضروری است.
+            دمو هم اشاره دارد که داشبوردها تفکیک‌شده و سطح دسترسی سازمانی دارد. در اجرای واقعی، لاگ ممیزی و سیاست نگهداری داده و اتصال به SSO اگر موجود باشد اضافه می‌شود.»
+          </aside>
+        </section>
+
+        <!-- Slide 18 -->
+        <section class="tna-slide" data-scheme="infra" data-timeline="تکنولوژی">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M72 84 H168 V156 H72 Z" />
+                <path d="M92 104 H148" />
+                <path d="M92 128 H160" opacity="0.8" />
+                <path d="M92 152 H138" opacity="0.6" />
+                <path d="M90 70 V84" />
+                <path d="M150 70 V84" />
+                <path d="M90 156 V170" />
+                <path d="M150 156 V170" />
+              </g>
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">تکنولوژی‌های پیشنهادی</div>
+                  <div class="brand__meta">استقرار استاندارد، امن، قابل پایش و مقیاس‌پذیر</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Production Stack</span>
+                <h2>ابزارها و تکنولوژی‌های پیشنهادی برای Production</h2>
+                <ul class="bullets">
+                  <li class="fragment">Frontend: <span class="ltr">React/Next.js</span> (RTL) + <span class="ltr">Tailwind</span></li>
+                  <li class="fragment">Charts: <span class="ltr">Recharts / ECharts</span></li>
+                  <li class="fragment">Backend API: <span class="ltr">Python (FastAPI)</span> یا <span class="ltr">Node.js</span></li>
+                  <li class="fragment">DB: <span class="ltr">PostgreSQL</span> + Object Storage برای فایل‌ها</li>
+                  <li class="fragment">Analytics/ML: <span class="ltr">pandas, scikit-learn</span> + Scheduler</li>
+                  <li class="fragment">DevOps: <span class="ltr">Docker + CI/CD + Monitoring + Backup</span></li>
+                </ul>
+                <div class="chips">
+                  <span class="chip chip--accent ltr">Next.js</span>
+                  <span class="chip chip--accent ltr">FastAPI</span>
+                  <span class="chip chip--accent ltr">PostgreSQL</span>
+                  <span class="chip chip--accent ltr">ECharts</span>
+                  <span class="chip chip--accent ltr">Docker</span>
+                  <span class="chip chip--accent ltr">CI/CD</span>
+                </div>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t18g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t18glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="84" y="92" width="632" height="416" rx="30" fill="url(#t18glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(140 142)">
+                    <rect x="0" y="0" width="520" height="90" rx="22" fill="rgba(51,65,85,0.05)" stroke="rgba(51,65,85,0.18)" stroke-width="2" />
+                    <rect x="0" y="116" width="250" height="110" rx="22" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+                    <rect x="270" y="116" width="250" height="110" rx="22" fill="rgba(6,182,212,0.05)" stroke="rgba(6,182,212,0.16)" stroke-width="2" />
+                    <rect x="0" y="252" width="520" height="90" rx="22" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+
+                    <g fill="rgba(11,18,32,0.44)">
+                      <rect x="24" y="26" width="210" height="12" rx="6" />
+                      <rect x="24" y="52" width="300" height="10" rx="5" opacity="0.75" />
+                      <rect x="24" y="146" width="160" height="12" rx="6" />
+                      <rect x="24" y="172" width="200" height="10" rx="5" opacity="0.75" />
+                      <rect x="294" y="146" width="160" height="12" rx="6" />
+                      <rect x="294" y="172" width="200" height="10" rx="5" opacity="0.75" />
+                      <rect x="24" y="278" width="220" height="12" rx="6" />
+                      <rect x="24" y="304" width="330" height="10" rx="5" opacity="0.75" />
+                    </g>
+
+                    <g fill="url(#t18g)" opacity="0.9">
+                      <circle cx="470" cy="46" r="10" />
+                      <circle cx="126" cy="208" r="8" opacity="0.9" />
+                      <circle cx="396" cy="208" r="8" opacity="0.9" />
+                      <circle cx="470" cy="298" r="10" opacity="0.85" />
+                    </g>
+                    <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="4" stroke-linecap="round">
+                      <path d="M470 56 V252" />
+                      <path d="M126 216 V252" opacity="0.85" />
+                      <path d="M396 216 V252" opacity="0.85" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>UI مدرن + API امن + تحلیل/ML + DevOps استاندارد</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «برای تولید، ترکیب استاندارد این است: UI تحت وب واکنش‌گرا، API امن، دیتابیس رابطه‌ای برای داده‌های ساختاریافته، ذخیره‌ساز فایل برای پیوست‌ها و گزارش‌ها،
+            و لایه تحلیل و ML برای تولید پیشنهادها و گزارش‌های هوشمند. استقرار هم کانتینری و قابل پایش انجام می‌شود.»
+          </aside>
+        </section>
+
+        <!-- Slide 19 -->
+        <section class="tna-slide" data-scheme="infra" data-timeline="زیرساخت">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="62" y="54" width="116" height="48" rx="14" />
+                <rect x="62" y="106" width="116" height="48" rx="14" opacity="0.8" />
+                <rect x="62" y="158" width="116" height="48" rx="14" opacity="0.6" />
+                <path d="M84 78 H120" />
+                <path d="M84 130 H140" opacity="0.8" />
+                <path d="M84 182 H112" opacity="0.6" />
+              </g>
+              <circle cx="160" cy="78" r="8" fill="currentColor" />
+              <circle cx="160" cy="130" r="8" fill="currentColor" opacity="0.85" />
+              <circle cx="160" cy="182" r="8" fill="currentColor" opacity="0.7" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">زیرساخت و اندازه‌گذاری</div>
+                  <div class="brand__meta">Pilot سبک، Production افزونه و قابل بازیابی</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Infrastructure</span>
+                <h2>سخت‌افزار و زیرساخت مورد نیاز</h2>
+                <ul class="bullets">
+                  <li class="fragment">Pilot: حداقل ۲ ماشین منطقی (App + DB)</li>
+                  <li class="fragment">Production: افزونگی <span class="ltr">(HA)</span> + بکاپ + <span class="ltr">DR</span></li>
+                  <li class="fragment">Storage: وابسته به تعداد کارکنان، دوره‌ها، فایل‌ها و مدت نگهداری</li>
+                  <li class="fragment">شبکه: دسترسی امن، تفکیک نقش‌ها، لاگ و مانیتورینگ</li>
+                </ul>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t19g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t19glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="84" y="92" width="632" height="416" rx="30" fill="url(#t19glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(160 140)">
+                    <rect x="0" y="0" width="220" height="360" rx="24" fill="rgba(51,65,85,0.05)" stroke="rgba(51,65,85,0.18)" stroke-width="2" />
+                    <rect x="260" y="0" width="220" height="360" rx="24" fill="rgba(6,182,212,0.05)" stroke="rgba(6,182,212,0.16)" stroke-width="2" />
+
+                    <g fill="rgba(11,18,32,0.42)">
+                      <rect x="26" y="28" width="140" height="12" rx="6" />
+                      <rect x="26" y="56" width="170" height="10" rx="5" opacity="0.75" />
+                      <rect x="286" y="28" width="140" height="12" rx="6" />
+                      <rect x="286" y="56" width="170" height="10" rx="5" opacity="0.75" />
+                    </g>
+
+                    <g transform="translate(26 96)">
+                      <rect x="0" y="0" width="168" height="70" rx="18" fill="rgba(29,78,216,0.05)" stroke="rgba(29,78,216,0.16)" stroke-width="2" />
+                      <rect x="0" y="92" width="168" height="70" rx="18" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+                      <rect x="0" y="184" width="168" height="70" rx="18" fill="rgba(245,158,11,0.05)" stroke="rgba(245,158,11,0.16)" stroke-width="2" />
+                    </g>
+
+                    <g transform="translate(286 96)">
+                      <rect x="0" y="0" width="168" height="70" rx="18" fill="rgba(220,38,38,0.06)" stroke="rgba(220,38,38,0.18)" stroke-width="2" />
+                      <rect x="0" y="92" width="168" height="70" rx="18" fill="rgba(11,18,32,0.04)" stroke="rgba(11,18,32,0.10)" stroke-width="2" />
+                      <rect x="0" y="184" width="168" height="70" rx="18" fill="rgba(16,185,129,0.05)" stroke="rgba(16,185,129,0.16)" stroke-width="2" />
+                    </g>
+
+                    <g fill="url(#t19g)" opacity="0.9">
+                      <circle cx="110" cy="316" r="10" />
+                      <circle cx="370" cy="316" r="10" opacity="0.85" />
+                    </g>
+                    <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="4" stroke-linecap="round">
+                      <path d="M110 326 V360" />
+                      <path d="M370 326 V360" opacity="0.85" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>شروع سریع، رشد مرحله‌ای، بدون تک‌نقطه شکست</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «برای پایلوت، دو سرویس جدا (اپلیکیشن و دیتابیس) کفایت می‌کند. برای تولید، افزونگی و بکاپ و بازیابی مهم است تا سامانه خودش تک‌نقطه شکست نباشد.
+            ذخیره‌سازی هم به تعداد کارکنان، تعداد دوره‌ها، فایل‌ها و سیاست نگهداری بستگی دارد و در شروع با اندازه‌گذاری واقعی تنظیم می‌شود.»
+          </aside>
+        </section>
+
+        <!-- Slide 20 -->
+        <section class="tna-slide" data-scheme="demo" data-timeline="موفقیت و نقشه راه">
+          <div class="slide-surface">
+            <svg class="watermark" style="color: var(--accent);" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M54 150 H172" />
+                <path d="M172 150 L150 128" />
+                <path d="M172 150 L150 172" />
+                <path d="M70 150 V114" opacity="0.55" />
+                <path d="M116 150 V96" opacity="0.55" />
+                <path d="M162 150 V78" opacity="0.55" />
+              </g>
+              <circle cx="70" cy="114" r="10" fill="currentColor" opacity="0.85" />
+              <circle cx="116" cy="96" r="10" fill="currentColor" opacity="0.75" />
+              <circle cx="162" cy="78" r="10" fill="currentColor" opacity="0.65" />
+            </svg>
+
+            <div class="slide-topbar">
+              <div class="brand">
+                <img src="assets/logos/vista.svg" alt="Vista" />
+                <div class="brand__text">
+                  <div class="brand__name">اجرای استاندارد و قابل سنجش</div>
+                  <div class="brand__meta">KPI روشن + استقرار مرحله‌ای + بهبود مستمر</div>
+                </div>
+              </div>
+              <div class="client">
+                <span>برق منطقه‌ای استان سمنان</span>
+                <img src="assets/logos/client.svg" alt="کارفرما" />
+              </div>
+            </div>
+
+            <div class="slide-body">
+              <div class="slide-text">
+                <span class="kicker">Success Metrics &amp; Roadmap</span>
+                <h2>معیارهای موفقیت و نقشه راه اجرا</h2>
+                <div class="cols2">
+                  <div class="card fragment">
+                    <div class="card__label">KPI موفقیت</div>
+                    <ul class="bullets" style="margin-top: 10px;">
+                      <li class="fragment">افزایش نرخ تکمیل دوره‌های اولویت‌دار</li>
+                      <li class="fragment">کاهش شکاف مهارتی پست‌های حیاتی</li>
+                      <li class="fragment">افزایش «همراستایی آموزشی» با اهداف</li>
+                      <li class="fragment">کاهش زمان برنامه‌ریزی دستی آموزش</li>
+                    </ul>
+                  </div>
+                  <div class="card fragment">
+                    <div class="card__label">نقشه راه</div>
+                    <ul class="bullets" style="margin-top: 10px;">
+                      <li class="fragment">۱) تثبیت دیکشنری مهارت و نقش‌ها</li>
+                      <li class="fragment">۲) اتصال داده‌های HR و سوابق آموزش</li>
+                      <li class="fragment">۳) پایلوت روی ۱ تا ۲ واحد حیاتی</li>
+                      <li class="fragment">۴) تنظیم KPI و داشبورد مدیریتی</li>
+                      <li class="fragment">۵) <span class="ltr">Rollout</span> مرحله‌ای + آموزش کاربران</li>
+                      <li class="fragment">۶) بهبود مستمر مدل‌ها با بازخورد</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="slide-visual" aria-hidden="true">
+                <svg class="ill" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="t20g" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" style="stop-color: var(--accent); stop-opacity: 0.92" />
+                      <stop offset="1" style="stop-color: var(--accent-2); stop-opacity: 0.92" />
+                    </linearGradient>
+                    <linearGradient id="t20glass" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.96)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.70)" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect x="84" y="92" width="632" height="416" rx="30" fill="url(#t20glass)" stroke="rgba(11,18,32,0.12)" stroke-width="2" />
+
+                  <g transform="translate(140 188)">
+                    <rect x="0" y="0" width="520" height="260" rx="26" fill="rgba(2,132,199,0.04)" stroke="rgba(2,132,199,0.16)" stroke-width="2" />
+                    <g fill="none" stroke="rgba(11,18,32,0.18)" stroke-width="6" stroke-linecap="round">
+                      <path d="M50 130 H470" />
+                      <path d="M470 130 L442 108" />
+                      <path d="M470 130 L442 152" />
+                    </g>
+                    <g fill="url(#t20g)">
+                      <circle cx="90" cy="130" r="12" />
+                      <circle cx="170" cy="130" r="12" opacity="0.92" />
+                      <circle cx="250" cy="130" r="12" opacity="0.86" />
+                      <circle cx="330" cy="130" r="12" opacity="0.8" />
+                      <circle cx="410" cy="130" r="12" opacity="0.74" />
+                    </g>
+                    <g fill="rgba(11,18,32,0.48)">
+                      <rect x="66" y="80" width="60" height="12" rx="6" />
+                      <rect x="146" y="160" width="90" height="12" rx="6" opacity="0.8" />
+                      <rect x="226" y="80" width="80" height="12" rx="6" opacity="0.75" />
+                      <rect x="306" y="160" width="90" height="12" rx="6" opacity="0.7" />
+                      <rect x="386" y="80" width="60" height="12" rx="6" opacity="0.65" />
+                    </g>
+                    <g fill="none" stroke="url(#t20g)" stroke-width="6" stroke-linecap="round">
+                      <path d="M90 130 V102" />
+                      <path d="M170 130 V156" opacity="0.85" />
+                      <path d="M250 130 V102" opacity="0.8" />
+                      <path d="M330 130 V156" opacity="0.75" />
+                      <path d="M410 130 V102" opacity="0.7" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="slide-footer">
+              <div>دمو امروز، مسیر استقرار مرحله‌ای فردا</div>
+              <div><a href="https://training.vistapower.ir/" target="_blank" rel="noopener" class="ltr">training.vistapower.ir</a></div>
+            </div>
+          </div>
+          <aside class="notes">
+            «موفقیت سامانه را با KPI می‌سنجیم: نرخ تکمیل دوره‌های مهم، کاهش شکاف مهارتی پست‌های حیاتی، افزایش شاخص همراستایی و کاهش زمان کار دستی آموزش.
+            اجرای استاندارد هم مرحله‌ای است: ابتدا فرهنگ مهارت و داده‌ها را تثبیت می‌کنیم، پایلوت می‌رویم، KPI را قفل می‌کنیم و سپس مرحله‌ای rollout می‌کنیم.»
+
+            سناریوی دمو پیشنهادی:
+            ابتدا شاخص‌های مدیریتی را نشان می‌دهم: کارکنان پایش‌شده، دوره‌های فعال، گزارش‌های AI و شاخص همراستایی.
+            سپس پیشنهاد هوشمند را نشان می‌دهم که سیستم چگونه برای پست‌های حیاتی پیشنهاد دوره می‌دهد.
+            بعد وارد تحلیل شکاف مهارتی می‌شوم و Heatmap واحدها را نمایش می‌دهم.
+            سپس تقویم آموزشی شمسی را باز می‌کنم و نشان می‌دهم برنامه‌ریزی با محدودیت‌های سازمانی چگونه انجام می‌شود.
+            در پایان گزارش مدیریتی خروجی را نمایش می‌دهم تا مسیر تصمیم و عددهای قابل دفاع مشخص باشد.
+          </aside>
+        </section>
+      </div>
+    </div>
+
+    <script src="vendor/reveal/dist/reveal.js"></script>
+    <script src="vendor/reveal/plugin/notes/notes.js"></script>
+    <script type="module" src="js/deck.js"></script>
+  </body>
+</html>

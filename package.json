@@ -1,0 +1,15 @@
+{
+  "name": "vista-training-needs-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "bash scripts/build-dist.sh",
+    "dev": "python3 -m http.server 4173",
+    "serve:dist": "python3 -m http.server 4173 --directory dist"
+  },
+  "dependencies": {
+    "@fontsource-variable/vazirmatn": "^5.2.8",
+    "reveal.js": "^5.2.1"
+  }
+}
+
